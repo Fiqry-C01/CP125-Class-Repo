@@ -80,3 +80,18 @@ else:
 
 total3 = after_discount3 + delivery_fee3
 print(f"Order 3: RM{total3:.2f}")
+
+def calculate_discount(item_price,quantity):
+    subtotal = item_price * quantity
+
+    if subtotal >= 200:
+       discount = subtotal * 0.15
+    elif subtotal >= 100:
+       discount = subtotal * 0.10
+    elif subtotal >= 50:
+       discount = subtotal * 0.05
+    else:
+       discount = 0
+    after_discount = subtotal - discount
+    return (after_discount)
+
